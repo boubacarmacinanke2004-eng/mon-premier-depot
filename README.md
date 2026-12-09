@@ -1,2 +1,2 @@
-TP Git - Stage Fullstack
+Projet - version A
 ## Suivi du TP
