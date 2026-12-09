@@ -1,0 +1,2 @@
+# objectifs 
+- Maîtriser Git
