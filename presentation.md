@@ -1,4 +1,8 @@
-Mes centres d'intérêt sont:
+Je réponds à l'identité de M. Macinanké Boubacar
+Centres d'intérêt:
+-le développement web
+-le sport
+-la lectureMes centres d'intérêt sont:
 -le développement web
 -la lecture
 -le sport
